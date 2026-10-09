@@ -1,0 +1,5 @@
+# Pris en compte par Google seulement à la racine d’un domaine (quand kevisual.studio sera branché).
+User-agent: *
+Allow: /
+
+Sitemap: https://kxvton.github.io/Kevisual1/sitemap.xml

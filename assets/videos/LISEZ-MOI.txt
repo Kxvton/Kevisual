@@ -1,0 +1,4 @@
+Dépose ici tes extraits vidéo (facultatif).
+Exemple : brutus.mp4, puis dans data.js, ajoute preview: "assets/videos/brutus.mp4" au projet Brutus.
+L'extrait se lancera au survol à la place de l'extrait YouTube (plus fluide).
+Garde-les courts (5 à 10 secondes, sans son, moins de 3 Mo).

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Plan du site pour Google. Domaine kevisual.studio branché : remplacer l’adresse ci-dessous. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://kxvton.github.io/Kevisual1/</loc>
+    <lastmod>2026-10-09</lastmod>
+    <image:image><image:loc>https://kxvton.github.io/Kevisual1/assets/images/kevin-terrain-1200.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kxvton.github.io/Kevisual1/assets/images/kevin-tournage.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kxvton.github.io/Kevisual1/assets/images/salman-couverture.jpg</image:loc></image:image>
+    <image:image><image:loc>https://kxvton.github.io/Kevisual1/assets/images/alice-transhumance.jpg</image:loc></image:image>
+  </url>
+</urlset>
